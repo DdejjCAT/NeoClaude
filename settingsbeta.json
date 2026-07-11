@@ -1,6 +1,6 @@
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "https://claude.nevpn2.fenst4r.live",
+    "ANTHROPIC_BASE_URL": "https://vds1.fenst4r.live/claude",
     "ANTHROPIC_AUTH_TOKEN": "$key",
     "ANTHROPIC_MODEL": "claude-sonnet-4-6",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-7",
